@@ -1,14 +1,14 @@
-# OperitForge
-Operit1 toolpkg 沙箱包
-。
-我创建沙箱包时，能节省30%的时间。
+# Operit1热更新沙盒包。
+
+agent创作沙箱包时，能节省30%的时间。
 
 对toolpkg的修改会立即生效：包会自动启动并热重载，无需手动激活或重启应用。
+
 与部署描述包相比，为AI部署功能包需要的步骤要多得多，因为这涉及实际读取JS代码、检查调用链以及重启验证。
 
 
-Operit1 toolpkg sandbox package.
 
+Operit1 hot update toolpkg.
 When I create a sandbox package, it saves 30% of the time.
 Changes to toolpkg take effect immediately: packages are automatically started and hot-reloaded, eliminating the need for manual activation or app restarts.
 
